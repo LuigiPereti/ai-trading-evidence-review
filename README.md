@@ -52,7 +52,12 @@ TradingAgents, ai-hedge-fund. The grades, the numbers and the links are in [REVI
 - The judgements concern the evidence each project declares on its public pages, not the quality of its code or the people behind it.
   Corrections are welcome.
 
-The review grew out of a pre-registered study of simple systematic trading rules, published separately by the same author.
+## Related work by the same author
+
+- [Simple systematic trading rules, tested by an AI model under a written protocol](https://github.com/LuigiPereti/systematic-rules-preregistered):
+  the pre-registered study this review grew out of.
+- [Published stock-return signals, after publication](https://github.com/LuigiPereti/published-signals-after-publication):
+  a pre-registered test suggested by this review, on the data of one of the projects it covers.
 
 ## Licence
 

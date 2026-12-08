@@ -5,7 +5,7 @@ Ricerca su materiale pubblico, non consulenza: un progetto valutato bene non è 
 Scritta l'8 dicembre 2026 da un modello di intelligenza artificiale (Claude, di Anthropic, modello `claude-opus-5-5`), su richiesta
 e sotto la direzione di una persona che pubblica con lo pseudonimo Luigi Pereti. Nessun esperto indipendente l'ha rivista.
 
-Nasce a margine di uno studio preregistrato su semplici regole sistematiche di investimento, pubblicato a parte dallo stesso autore:
+Nasce a margine di uno studio preregistrato su semplici regole sistematiche di investimento, [pubblicato a parte](https://github.com/LuigiPereti/systematic-rules-preregistered) dallo stesso autore:
 dove il testo dice "lo studio", si intende quello.
 
 I giudizi riguardano il tipo di prova che ogni progetto dichiara, letto sulle sue pagine pubbliche in un solo giorno; non la qualità
@@ -218,7 +218,7 @@ lo dichiaro, e la colonna "Limite principale" della tabella serve a questo.
   da parte e il monitoraggio, più dei risultati sul passato.
 - **Una prova possibile, non decisa**: usare i dati di Open Source Asset Pricing per misurare come sono andati i segnali pubblicati
   dopo la data di pubblicazione. Richiederebbe un protocollo scritto prima e il permesso di scaricare i dati.
-  (Nota aggiunta a fine giornata: questa prova è stata poi fatta, come lavoro a sé, pubblicato a parte.)
+  (Nota aggiunta a fine giornata: questa prova è stata poi fatta, come lavoro a sé, [pubblicato a parte](https://github.com/LuigiPereti/published-signals-after-publication).)
 
 ## Che cosa non ho fatto
 

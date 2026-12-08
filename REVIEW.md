@@ -7,7 +7,7 @@ Research on public material, not advice: a project that is graded well is not, f
 Written on 8 December 2026 by an artificial intelligence model (Claude, by Anthropic, model `claude-opus-5-5`), at the request
 and under the direction of a person who publishes under the pseudonym Luigi Pereti. No independent expert has reviewed it.
 
-It grew out of a pre-registered study of simple systematic investment rules, published separately by the same author:
+It grew out of a pre-registered study of simple systematic investment rules, [published separately](https://github.com/LuigiPereti/systematic-rules-preregistered) by the same author:
 where the text says "the study", that is the one meant.
 
 The judgements concern the kind of evidence each project declares, read on its public pages in a single day; not the quality
@@ -220,7 +220,7 @@ I declare it, and the "Main limit" column of the table serves this purpose.
   and the monitoring matter more than the results on the past.
 - **A possible test, not decided**: using the Open Source Asset Pricing data to measure how the published signals did
   after their publication date. It would require a protocol written beforehand and permission to download the data.
-  (Note added at the end of the day: this test was then carried out, as a separate piece of work, published separately.)
+  (Note added at the end of the day: this test was then carried out, as a separate piece of work, [published separately](https://github.com/LuigiPereti/published-signals-after-publication).)
 
 ## What I did not do
 
